@@ -1,0 +1,100 @@
+
+# ============================
+# Dependencies
+# ============================
+node_modules/
+.pnpm-store/
+
+# ============================
+# Environment & Secrets
+# ============================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+*.pem
+*.key
+
+# ============================
+# Build Output
+# ============================
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# ============================
+# Framework-specific
+# ============================
+
+# Next.js
+.next/
+.vercel/
+
+# Nuxt.js
+.nuxt/
+.output/
+
+# SvelteKit
+.svelte-kit/
+
+# ============================
+# Cache & Temporary Files
+# ============================
+.cache/
+.turbo/
+.parcel-cache/
+.nyc_output/
+tmp/
+temp/
+*.tmp
+
+# ============================
+# Logs
+# ============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# OS-generated Files
+# ============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ============================
+# IDE / Editor
+# ============================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+*.swp
+*.swo
+
+# ============================
+# Testing
+# ============================
+test-results/
+playwright-report/
+blob-report/
+
+# ============================
+# Local Database
+# ============================
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================
+# Local Uploads
+# ============================
+uploads/
+storage/uploads/
