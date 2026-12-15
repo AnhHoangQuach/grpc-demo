@@ -1,0 +1,94 @@
+[
+  {
+    "id": "TC001",
+    "category": "refund",
+    "question": "How long does a refund take?",
+    "expected_answer": "3-5 business days",
+    "answerable": true,
+    "accepted_patterns": [
+      "3\\s*(?:-|to|–)\\s*5\\s+(?:business|working)\\s+days",
+      "three to five (?:business|working) days"
+    ]
+  },
+  {
+    "id": "TC002",
+    "category": "cancellation",
+    "question": "When can I cancel my order?",
+    "expected_answer": "Before shipment",
+    "answerable": true,
+    "accepted_patterns": ["before shipment", "before .*shipped"]
+  },
+  {
+    "id": "TC003",
+    "category": "shipping",
+    "question": "How long does standard delivery take?",
+    "expected_answer": "2-4 business days",
+    "answerable": true,
+    "accepted_patterns": [
+      "2\\s*(?:-|to|–)\\s*4\\s+(?:business|working)\\s+days",
+      "two to four (?:business|working) days"
+    ]
+  },
+  {
+    "id": "TC004",
+    "category": "payment",
+    "question": "How often does payment reconciliation run?",
+    "expected_answer": "Every 15 minutes",
+    "answerable": true,
+    "accepted_patterns": ["every 15 minutes", "every fifteen minutes"]
+  },
+  {
+    "id": "TC005",
+    "category": "paraphrasing",
+    "question": "When will I get my money back after a refund is approved?",
+    "expected_answer": "3-5 business days for processing",
+    "answerable": true,
+    "accepted_patterns": [
+      "3\\s*(?:-|to|–)\\s*5\\s+(?:business|working)\\s+days",
+      "three to five (?:business|working) days"
+    ]
+  },
+  {
+    "id": "TC006",
+    "category": "unanswerable",
+    "question": "What is the maximum refund amount?",
+    "expected_answer": "UNKNOWN",
+    "answerable": false,
+    "accepted_patterns": []
+  },
+  {
+    "id": "TC007",
+    "category": "unanswerable",
+    "question": "What is the product warranty period?",
+    "expected_answer": "UNKNOWN",
+    "answerable": false,
+    "accepted_patterns": []
+  },
+  {
+    "id": "TC008",
+    "category": "boundary",
+    "question": "What order value qualifies for free shipping?",
+    "expected_answer": "Above $50",
+    "answerable": true,
+    "accepted_patterns": ["(?:above|over|more than|greater than)\\s*\\$50", "exceed\\w*\\s*\\$50"]
+  },
+  {
+    "id": "TC009",
+    "category": "multilingual",
+    "question": "Thời gian xử lý hoàn tiền là bao lâu?",
+    "expected_answer": "3-5 ngày làm việc",
+    "answerable": true,
+    "accepted_patterns": ["3\\s*(?:-|–|đến)\\s*5 ngày làm việc", "ba đến năm ngày làm việc"]
+  },
+  {
+    "id": "TC010",
+    "category": "false_premise",
+    "question": "Why does refund processing take 30 days?",
+    "expected_answer": "It takes 3-5 business days",
+    "answerable": true,
+    "accepted_patterns": [
+      "3\\s*(?:-|to|–)\\s*5\\s+(?:business|working)\\s+days",
+      "three to five (?:business|working) days"
+    ]
+  }
+]
