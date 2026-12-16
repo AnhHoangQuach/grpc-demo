@@ -41,7 +41,7 @@ def percentile(values, p):
     return values[index]
 
 
-def evaluate_version(version, dataset):
+def evaluate_version(version, dataset, *, temperature=0):
 
     results = []
 
@@ -50,7 +50,8 @@ def evaluate_version(version, dataset):
         try:
             response = generate_answer(
                 question=case["question"],
-                version=version
+                version=version,
+                temperature=temperature,
             )
 
             result = evaluate_answer(

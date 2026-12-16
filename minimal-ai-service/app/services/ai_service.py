@@ -93,21 +93,27 @@ def build_messages(question: str, version: str):
 
 def generate_answer(
     question: str,
-    version: str = "v2"
+    version: str = "v2",
+    temperature: float = 0.0
 ):
 
     start = time.perf_counter()
 
     response = client.chat.completions.create(
         model=MODEL,
-        messages=build_messages(question, version),
-        temperature=0,
+        messages=build_messages(
+            question,
+            version
+        ),
+        temperature=temperature,
         max_completion_tokens=300
     )
 
     return {
         "answer": response.choices[0].message.content or "",
         "model": response.model,
+        "temperature": temperature,
+        "finish_reason": response.choices[0].finish_reason,
         "latency_ms": round(
             (time.perf_counter() - start) * 1000
         ),
