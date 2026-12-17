@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import StreamingResponse
 from openai import (
     APIError,
     APITimeoutError,
@@ -7,6 +8,7 @@ from openai import (
 
 from app.schemas import ChatRequest, ChatResponse
 from app.services.ai_service import generate_answer
+from app.services.streaming_service import stream_answer
 
 
 app = FastAPI(
@@ -14,6 +16,19 @@ app = FastAPI(
     description="E-commerce AI Customer Support",
     version="1.0.0"
 )
+
+
+@app.post("/api/chat/stream")
+async def chat_stream(request: ChatRequest):
+
+    return StreamingResponse(
+        stream_answer(request.question),
+        media_type="application/x-ndjson",
+        headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no"
+        }
+    )
 
 
 @app.get("/health")
