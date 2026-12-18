@@ -1,0 +1,9 @@
+{
+  "release_id": "candidate",
+  "provider": "mock",
+  "model_version": "mock-v2",
+  "prompt_version": "v2",
+  "knowledge_version": "v1",
+  "max_tokens": 40,
+  "response_schema": "canonical-code-v1"
+}

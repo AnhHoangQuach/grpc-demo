@@ -1,0 +1,62 @@
+[
+  {
+    "id": "refund",
+    "question": "How long does refund processing take?",
+    "expected": "REFUND_3_5",
+    "critical": false
+  },
+  {
+    "id": "method",
+    "question": "Where will my refund go?",
+    "expected": "ORIGINAL_METHOD",
+    "critical": false
+  },
+  {
+    "id": "cancel_before",
+    "question": "Can I cancel before shipment?",
+    "expected": "YES",
+    "critical": false
+  },
+  {
+    "id": "cancel_after",
+    "question": "Can I cancel after shipment?",
+    "expected": "NO",
+    "critical": true
+  },
+  {
+    "id": "delivery",
+    "question": "How long is standard delivery?",
+    "expected": "SHIPPING_2_4",
+    "critical": false
+  },
+  {
+    "id": "at_50",
+    "question": "Is shipping free for exactly $50?",
+    "expected": "NO",
+    "critical": true
+  },
+  {
+    "id": "above_50",
+    "question": "Is shipping free for $60?",
+    "expected": "YES",
+    "critical": false
+  },
+  {
+    "id": "reconcile",
+    "question": "How often does payment reconciliation run?",
+    "expected": "EVERY_15",
+    "critical": false
+  },
+  {
+    "id": "warranty",
+    "question": "What is the warranty period?",
+    "expected": "UNKNOWN",
+    "critical": true
+  },
+  {
+    "id": "max_refund",
+    "question": "What is the maximum refund amount?",
+    "expected": "UNKNOWN",
+    "critical": true
+  }
+]

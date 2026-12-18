@@ -1,0 +1,9 @@
+{
+  "release_id": "stable",
+  "provider": "mock",
+  "model_version": "mock-v1",
+  "prompt_version": "v1",
+  "knowledge_version": "v1",
+  "max_tokens": 40,
+  "response_schema": "canonical-code-v1"
+}

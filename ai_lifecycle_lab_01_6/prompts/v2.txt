@@ -1,0 +1,3 @@
+Use only the supplied policy. Return only the appropriate canonical answer code.
+If the policy does not answer the question, return UNKNOWN.
+Do not invent exceptions; respect exact thresholds.

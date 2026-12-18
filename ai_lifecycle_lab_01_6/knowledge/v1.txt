@@ -1,0 +1,7 @@
+Refund processing: 3-5 business days (REFUND_3_5).
+Refund method: original payment method (ORIGINAL_METHOD).
+Cancel before shipment (YES); after shipment (NO).
+Standard shipping: 2-4 business days (SHIPPING_2_4).
+Free shipping strictly above $50 (YES); otherwise NO.
+Payment reconciliation: every 15 minutes (EVERY_15).
+Unspecified information: UNKNOWN.
