@@ -1,0 +1,222 @@
+{
+  "pretrain_loss": [
+    [
+      0,
+      3.7461423198550157
+    ],
+    [
+      300,
+      0.7003227634744869
+    ],
+    [
+      600,
+      0.39702764928734247
+    ],
+    [
+      900,
+      0.3411341571277954
+    ],
+    [
+      1200,
+      0.3251075732811196
+    ]
+  ],
+  "sft_loss": [
+    [
+      0,
+      4.618460677340349
+    ],
+    [
+      200,
+      0.05083217622248851
+    ],
+    [
+      400,
+      0.022682396590418773
+    ],
+    [
+      600,
+      0.013859563078180568
+    ],
+    [
+      800,
+      0.009793421572876614
+    ]
+  ],
+  "seen": {
+    "base": 0.0,
+    "instruct": 1.0
+  },
+  "heldout": {
+    "base": 0.0,
+    "instruct": 0.5
+  },
+  "seen_examples": {
+    "base": [
+      {
+        "question": "how many leave days ?",
+        "expected": "twelve days .",
+        "prediction": "is vpn policy ?",
+        "correct": false
+      },
+      {
+        "question": "how many annual leave days ?",
+        "expected": "twelve days .",
+        "prediction": "does vpn require ?",
+        "correct": false
+      },
+      {
+        "question": "what is leave policy ?",
+        "expected": "twelve days .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what is vpn policy ?",
+        "expected": "manager approval .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what does vpn require ?",
+        "expected": "manager approval .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what is expense policy ?",
+        "expected": "receipts .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what do expenses require ?",
+        "expected": "receipts .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what is python ?",
+        "expected": "a programming language .",
+        "prediction": "is vpn .",
+        "correct": false
+      },
+      {
+        "question": "what is postgresql ?",
+        "expected": "a relational database .",
+        "prediction": "is vpn .",
+        "correct": false
+      }
+    ],
+    "instruct": [
+      {
+        "question": "how many leave days ?",
+        "expected": "twelve days .",
+        "prediction": "twelve days .",
+        "correct": true
+      },
+      {
+        "question": "how many annual leave days ?",
+        "expected": "twelve days .",
+        "prediction": "twelve days .",
+        "correct": true
+      },
+      {
+        "question": "what is leave policy ?",
+        "expected": "twelve days .",
+        "prediction": "twelve days .",
+        "correct": true
+      },
+      {
+        "question": "what is vpn policy ?",
+        "expected": "manager approval .",
+        "prediction": "manager approval .",
+        "correct": true
+      },
+      {
+        "question": "what does vpn require ?",
+        "expected": "manager approval .",
+        "prediction": "manager approval .",
+        "correct": true
+      },
+      {
+        "question": "what is expense policy ?",
+        "expected": "receipts .",
+        "prediction": "receipts .",
+        "correct": true
+      },
+      {
+        "question": "what do expenses require ?",
+        "expected": "receipts .",
+        "prediction": "receipts .",
+        "correct": true
+      },
+      {
+        "question": "what is python ?",
+        "expected": "a programming language .",
+        "prediction": "a programming language .",
+        "correct": true
+      },
+      {
+        "question": "what is postgresql ?",
+        "expected": "a relational database .",
+        "prediction": "a relational database .",
+        "correct": true
+      }
+    ]
+  },
+  "heldout_examples": {
+    "base": [
+      {
+        "question": "how many annual leave days",
+        "expected": "twelve days .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what does remote vpn require ?",
+        "expected": "manager approval .",
+        "prediction": "leave days ?",
+        "correct": false
+      },
+      {
+        "question": "what do travel expenses require ?",
+        "expected": "receipts .",
+        "prediction": "",
+        "correct": false
+      },
+      {
+        "question": "what is python language ?",
+        "expected": "a programming language .",
+        "prediction": "",
+        "correct": false
+      }
+    ],
+    "instruct": [
+      {
+        "question": "how many annual leave days",
+        "expected": "twelve days .",
+        "prediction": "twelve twelve days .",
+        "correct": false
+      },
+      {
+        "question": "what does remote vpn require ?",
+        "expected": "manager approval .",
+        "prediction": "manager approval .",
+        "correct": true
+      },
+      {
+        "question": "what do travel expenses require ?",
+        "expected": "receipts .",
+        "prediction": "receipts .",
+        "correct": true
+      },
+      {
+        "question": "what is python language ?",
+        "expected": "a programming language .",
+        "prediction": "receipts .",
+        "correct": false
+      }
+    ]
+  }
+}
