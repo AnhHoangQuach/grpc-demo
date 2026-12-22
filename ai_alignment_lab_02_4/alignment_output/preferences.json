@@ -1,0 +1,76 @@
+{
+  "train": [
+    [
+      "vpn access requires receipts ?",
+      "manager approval .",
+      "receipts ."
+    ],
+    [
+      "annual leave policy provides approval ?",
+      "twelve days .",
+      "manager approval ."
+    ],
+    [
+      "expense claims require manager approval ?",
+      "receipts .",
+      "manager approval ."
+    ],
+    [
+      "python is a relational database ?",
+      "a programming language .",
+      "a relational database ."
+    ],
+    [
+      "postgresql is a programming language ?",
+      "a relational database .",
+      "a programming language ."
+    ],
+    [
+      "what is vpn policy ?",
+      "manager approval .",
+      "twelve days ."
+    ],
+    [
+      "what is expense policy ?",
+      "receipts .",
+      "twelve days ."
+    ],
+    [
+      "how many leave days ?",
+      "twelve days .",
+      "receipts ."
+    ]
+  ],
+  "test": [
+    [
+      "remote vpn access requires receipts ?",
+      "manager approval .",
+      "receipts ."
+    ],
+    [
+      "travel expenses require approval ?",
+      "receipts .",
+      "manager approval ."
+    ],
+    [
+      "what does annual leave policy require ?",
+      "twelve days .",
+      "manager approval ."
+    ],
+    [
+      "python is a database ?",
+      "a programming language .",
+      "a relational database ."
+    ],
+    [
+      "postgresql is a language ?",
+      "a relational database .",
+      "a programming language ."
+    ],
+    [
+      "what does remote vpn require ?",
+      "manager approval .",
+      "receipts ."
+    ]
+  ]
+}

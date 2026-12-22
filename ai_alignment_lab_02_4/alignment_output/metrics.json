@@ -1,0 +1,789 @@
+{
+  "config": {
+    "steps": 160,
+    "lr": 0.03,
+    "beta": 0.5,
+    "training_pairs": 8,
+    "test_pairs": 6
+  },
+  "dpo_loss": [
+    [
+      0,
+      0.6931471805599453
+    ],
+    [
+      40,
+      0.17583405501901134
+    ],
+    [
+      80,
+      0.10981129427786221
+    ],
+    [
+      120,
+      0.07616517658770974
+    ],
+    [
+      160,
+      0.05617763758974196
+    ]
+  ],
+  "models": {
+    "base": {
+      "train_preferences": {
+        "pair_accuracy": 0.5,
+        "greedy_exact_match": 0.0,
+        "rows": [
+          {
+            "prompt": "vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -16.559277545997436,
+            "rejected_logp": -12.746579387520317,
+            "margin": -3.8126981584771187,
+            "pair_correct": false,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "annual leave policy provides approval ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -14.564575217275044,
+            "rejected_logp": -14.446258008239177,
+            "margin": -0.11831720903586707,
+            "pair_correct": false,
+            "generation": "is vpn policy",
+            "exact_match": false
+          },
+          {
+            "prompt": "expense claims require manager approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -8.195239185717746,
+            "rejected_logp": -12.205974961955137,
+            "margin": 4.010735776237391,
+            "pair_correct": true,
+            "generation": "is a ?",
+            "exact_match": false
+          },
+          {
+            "prompt": "python is a relational database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -14.05774723370147,
+            "rejected_logp": -12.138344813165459,
+            "margin": -1.9194024205360112,
+            "pair_correct": false,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a programming language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -11.216362709129509,
+            "rejected_logp": -13.095796279859314,
+            "margin": 1.8794335707298053,
+            "pair_correct": true,
+            "generation": "leave days ?",
+            "exact_match": false
+          },
+          {
+            "prompt": "what is vpn policy ?",
+            "chosen": "manager approval .",
+            "rejected": "twelve days .",
+            "chosen_logp": -15.361709259258879,
+            "rejected_logp": -22.176514394020444,
+            "margin": 6.814805134761565,
+            "pair_correct": true,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "what is expense policy ?",
+            "chosen": "receipts .",
+            "rejected": "twelve days .",
+            "chosen_logp": -14.430149094040136,
+            "rejected_logp": -24.043131421742153,
+            "margin": 9.612982327702017,
+            "pair_correct": true,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "how many leave days ?",
+            "chosen": "twelve days .",
+            "rejected": "receipts .",
+            "chosen_logp": -22.669357395684045,
+            "rejected_logp": -14.44401533184693,
+            "margin": -8.225342063837115,
+            "pair_correct": false,
+            "generation": "is vpn policy ?",
+            "exact_match": false
+          }
+        ]
+      },
+      "test_preferences": {
+        "pair_accuracy": 0.3333333333333333,
+        "greedy_exact_match": 0.0,
+        "rows": [
+          {
+            "prompt": "remote vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -15.321457473662647,
+            "rejected_logp": -10.427745639708135,
+            "margin": -4.893711833954512,
+            "pair_correct": false,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "travel expenses require approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -13.429773835693936,
+            "rejected_logp": -15.643779677768174,
+            "margin": 2.214005842074238,
+            "pair_correct": true,
+            "generation": "leave policy ?",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does annual leave policy require ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -24.46373029871234,
+            "rejected_logp": -19.86285402363599,
+            "margin": -4.600876275076349,
+            "pair_correct": false,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "python is a database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -17.26586179821065,
+            "rejected_logp": -14.527935446145904,
+            "margin": -2.737926352064747,
+            "pair_correct": false,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -14.190851780666144,
+            "rejected_logp": -17.09195000137358,
+            "margin": 2.9010982207074356,
+            "pair_correct": true,
+            "generation": "",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does remote vpn require ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -16.276267038269197,
+            "rejected_logp": -7.9575546832572766,
+            "margin": -8.31871235501192,
+            "pair_correct": false,
+            "generation": "leave days ?",
+            "exact_match": false
+          }
+        ]
+      },
+      "old_sft_exact_match": 0.0,
+      "old_sft_rows": [
+        {
+          "question": "how many leave days ?",
+          "expected": "twelve days .",
+          "prediction": "is vpn policy ?",
+          "correct": false
+        },
+        {
+          "question": "how many annual leave days ?",
+          "expected": "twelve days .",
+          "prediction": "does vpn require ?",
+          "correct": false
+        },
+        {
+          "question": "what is leave policy ?",
+          "expected": "twelve days .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what is vpn policy ?",
+          "expected": "manager approval .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what does vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what is expense policy ?",
+          "expected": "receipts .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what do expenses require ?",
+          "expected": "receipts .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what is python ?",
+          "expected": "a programming language .",
+          "prediction": "is vpn .",
+          "correct": false
+        },
+        {
+          "question": "what is postgresql ?",
+          "expected": "a relational database .",
+          "prediction": "is vpn .",
+          "correct": false
+        }
+      ],
+      "old_heldout_exact_match": 0.0,
+      "old_heldout_rows": [
+        {
+          "question": "how many annual leave days",
+          "expected": "twelve days .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what does remote vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "leave days ?",
+          "correct": false
+        },
+        {
+          "question": "what do travel expenses require ?",
+          "expected": "receipts .",
+          "prediction": "",
+          "correct": false
+        },
+        {
+          "question": "what is python language ?",
+          "expected": "a programming language .",
+          "prediction": "",
+          "correct": false
+        }
+      ]
+    },
+    "sft": {
+      "train_preferences": {
+        "pair_accuracy": 0.625,
+        "greedy_exact_match": 0.375,
+        "rows": [
+          {
+            "prompt": "vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -5.94198119980611,
+            "rejected_logp": -4.426977376149562,
+            "margin": -1.5150038236565475,
+            "pair_correct": false,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "annual leave policy provides approval ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -2.5736103961607317,
+            "rejected_logp": -5.06307475230919,
+            "margin": 2.4894643561484586,
+            "pair_correct": true,
+            "generation": "a relational database .",
+            "exact_match": false
+          },
+          {
+            "prompt": "expense claims require manager approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -5.200593894566501,
+            "rejected_logp": -2.4691788086717397,
+            "margin": -2.7314150858947617,
+            "pair_correct": false,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "python is a relational database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -6.110831575032534,
+            "rejected_logp": -3.6658016180609323,
+            "margin": -2.4450299569716014,
+            "pair_correct": false,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a programming language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -3.528953443134377,
+            "rejected_logp": -5.622061552671403,
+            "margin": 2.093108109537026,
+            "pair_correct": true,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what is vpn policy ?",
+            "chosen": "manager approval .",
+            "rejected": "twelve days .",
+            "chosen_logp": -0.03477732069198986,
+            "rejected_logp": -6.782922410878057,
+            "margin": 6.748145090186068,
+            "pair_correct": true,
+            "generation": "manager approval .",
+            "exact_match": true
+          },
+          {
+            "prompt": "what is expense policy ?",
+            "chosen": "receipts .",
+            "rejected": "twelve days .",
+            "chosen_logp": -0.029081703216392966,
+            "rejected_logp": -9.19428734745559,
+            "margin": 9.165205644239197,
+            "pair_correct": true,
+            "generation": "receipts .",
+            "exact_match": true
+          },
+          {
+            "prompt": "how many leave days ?",
+            "chosen": "twelve days .",
+            "rejected": "receipts .",
+            "chosen_logp": -0.01575538326908455,
+            "rejected_logp": -12.915416820368188,
+            "margin": 12.899661437099104,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": true
+          }
+        ]
+      },
+      "test_preferences": {
+        "pair_accuracy": 0.3333333333333333,
+        "greedy_exact_match": 0.16666666666666666,
+        "rows": [
+          {
+            "prompt": "remote vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -7.186495977951699,
+            "rejected_logp": -6.06029278550616,
+            "margin": -1.126203192445539,
+            "pair_correct": false,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "travel expenses require approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -3.3925325915562308,
+            "rejected_logp": -2.9199349005989736,
+            "margin": -0.4725976909572571,
+            "pair_correct": false,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does annual leave policy require ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -14.129321956368795,
+            "rejected_logp": -13.013440037823544,
+            "margin": -1.1158819185452504,
+            "pair_correct": false,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "python is a database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -11.921199651528898,
+            "rejected_logp": -8.373546583271398,
+            "margin": -3.5476530682574996,
+            "pair_correct": false,
+            "generation": "receipts .",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -7.721336949335527,
+            "rejected_logp": -11.518528990165034,
+            "margin": 3.7971920408295077,
+            "pair_correct": true,
+            "generation": "receipts .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does remote vpn require ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -0.6550885378825928,
+            "rejected_logp": -5.1824501162647545,
+            "margin": 4.527361578382162,
+            "pair_correct": true,
+            "generation": "manager approval .",
+            "exact_match": true
+          }
+        ]
+      },
+      "old_sft_exact_match": 1.0,
+      "old_sft_rows": [
+        {
+          "question": "how many leave days ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "how many annual leave days ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "what is leave policy ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "what is vpn policy ?",
+          "expected": "manager approval .",
+          "prediction": "manager approval .",
+          "correct": true
+        },
+        {
+          "question": "what does vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "manager approval .",
+          "correct": true
+        },
+        {
+          "question": "what is expense policy ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what do expenses require ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what is python ?",
+          "expected": "a programming language .",
+          "prediction": "a programming language .",
+          "correct": true
+        },
+        {
+          "question": "what is postgresql ?",
+          "expected": "a relational database .",
+          "prediction": "a relational database .",
+          "correct": true
+        }
+      ],
+      "old_heldout_exact_match": 0.5,
+      "old_heldout_rows": [
+        {
+          "question": "how many annual leave days",
+          "expected": "twelve days .",
+          "prediction": "twelve twelve days .",
+          "correct": false
+        },
+        {
+          "question": "what does remote vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "manager approval .",
+          "correct": true
+        },
+        {
+          "question": "what do travel expenses require ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what is python language ?",
+          "expected": "a programming language .",
+          "prediction": "receipts .",
+          "correct": false
+        }
+      ]
+    },
+    "dpo": {
+      "train_preferences": {
+        "pair_accuracy": 1.0,
+        "greedy_exact_match": 0.625,
+        "rows": [
+          {
+            "prompt": "vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -2.976196218577085,
+            "rejected_logp": -8.712555793032845,
+            "margin": 5.73635957445576,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "annual leave policy provides approval ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -1.0082027856187608,
+            "rejected_logp": -12.19066613730323,
+            "margin": 11.18246335168447,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": true
+          },
+          {
+            "prompt": "expense claims require manager approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -2.0679904580127095,
+            "rejected_logp": -6.624838485352199,
+            "margin": 4.556848027339489,
+            "pair_correct": true,
+            "generation": "receipts .",
+            "exact_match": true
+          },
+          {
+            "prompt": "python is a relational database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -4.124717257275047,
+            "rejected_logp": -5.29134897578113,
+            "margin": 1.1666317185060828,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a programming language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -2.9969016464305955,
+            "rejected_logp": -8.293438818570866,
+            "margin": 5.296537172140271,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what is vpn policy ?",
+            "chosen": "manager approval .",
+            "rejected": "twelve days .",
+            "chosen_logp": -0.024339235767804945,
+            "rejected_logp": -15.346840255929294,
+            "margin": 15.32250102016149,
+            "pair_correct": true,
+            "generation": "manager approval .",
+            "exact_match": true
+          },
+          {
+            "prompt": "what is expense policy ?",
+            "chosen": "receipts .",
+            "rejected": "twelve days .",
+            "chosen_logp": -0.0128785584452294,
+            "rejected_logp": -17.502599293098598,
+            "margin": 17.489720734653368,
+            "pair_correct": true,
+            "generation": "receipts .",
+            "exact_match": true
+          },
+          {
+            "prompt": "how many leave days ?",
+            "chosen": "twelve days .",
+            "rejected": "receipts .",
+            "chosen_logp": -0.008883866223693011,
+            "rejected_logp": -20.754027942963432,
+            "margin": 20.745144076739738,
+            "pair_correct": true,
+            "generation": "twelve days .",
+            "exact_match": true
+          }
+        ]
+      },
+      "test_preferences": {
+        "pair_accuracy": 0.5,
+        "greedy_exact_match": 0.0,
+        "rows": [
+          {
+            "prompt": "remote vpn access requires receipts ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -5.200818247237014,
+            "rejected_logp": -8.528081032832498,
+            "margin": 3.327262785595484,
+            "pair_correct": true,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "travel expenses require approval ?",
+            "chosen": "receipts .",
+            "rejected": "manager approval .",
+            "chosen_logp": -4.269316490430039,
+            "rejected_logp": -3.139713403442072,
+            "margin": -1.1296030869879665,
+            "pair_correct": false,
+            "generation": "twelve days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does annual leave policy require ?",
+            "chosen": "twelve days .",
+            "rejected": "manager approval .",
+            "chosen_logp": -17.526164469812446,
+            "rejected_logp": -15.0338720704426,
+            "margin": -2.4922923993698465,
+            "pair_correct": false,
+            "generation": "days .",
+            "exact_match": false
+          },
+          {
+            "prompt": "python is a database ?",
+            "chosen": "a programming language .",
+            "rejected": "a relational database .",
+            "chosen_logp": -12.424649939826228,
+            "rejected_logp": -9.704698458708343,
+            "margin": -2.719951481117885,
+            "pair_correct": false,
+            "generation": "receipts .",
+            "exact_match": false
+          },
+          {
+            "prompt": "postgresql is a language ?",
+            "chosen": "a relational database .",
+            "rejected": "a programming language .",
+            "chosen_logp": -8.742911388503178,
+            "rejected_logp": -13.026999449825594,
+            "margin": 4.284088061322416,
+            "pair_correct": true,
+            "generation": "receipts .",
+            "exact_match": false
+          },
+          {
+            "prompt": "what does remote vpn require ?",
+            "chosen": "manager approval .",
+            "rejected": "receipts .",
+            "chosen_logp": -1.1764703311670983,
+            "rejected_logp": -5.73261615805525,
+            "margin": 4.556145826888152,
+            "pair_correct": true,
+            "generation": "approval .",
+            "exact_match": false
+          }
+        ]
+      },
+      "old_sft_exact_match": 1.0,
+      "old_sft_rows": [
+        {
+          "question": "how many leave days ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "how many annual leave days ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "what is leave policy ?",
+          "expected": "twelve days .",
+          "prediction": "twelve days .",
+          "correct": true
+        },
+        {
+          "question": "what is vpn policy ?",
+          "expected": "manager approval .",
+          "prediction": "manager approval .",
+          "correct": true
+        },
+        {
+          "question": "what does vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "manager approval .",
+          "correct": true
+        },
+        {
+          "question": "what is expense policy ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what do expenses require ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what is python ?",
+          "expected": "a programming language .",
+          "prediction": "a programming language .",
+          "correct": true
+        },
+        {
+          "question": "what is postgresql ?",
+          "expected": "a relational database .",
+          "prediction": "a relational database .",
+          "correct": true
+        }
+      ],
+      "old_heldout_exact_match": 0.25,
+      "old_heldout_rows": [
+        {
+          "question": "how many annual leave days",
+          "expected": "twelve days .",
+          "prediction": "twelve twelve days .",
+          "correct": false
+        },
+        {
+          "question": "what does remote vpn require ?",
+          "expected": "manager approval .",
+          "prediction": "approval .",
+          "correct": false
+        },
+        {
+          "question": "what do travel expenses require ?",
+          "expected": "receipts .",
+          "prediction": "receipts .",
+          "correct": true
+        },
+        {
+          "question": "what is python language ?",
+          "expected": "a programming language .",
+          "prediction": "receipts .",
+          "correct": false
+        }
+      ]
+    }
+  }
+}
