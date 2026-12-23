@@ -1,0 +1,324 @@
+[
+  {
+    "model": "base",
+    "config": "greedy",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 1.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      ""
+    ]
+  },
+  {
+    "model": "base",
+    "config": "T=0.5",
+    "trials": 100,
+    "unique": 5,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 1.76,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "",
+      "vpn .",
+      "vpn access days ?"
+    ]
+  },
+  {
+    "model": "base",
+    "config": "T=1",
+    "trials": 100,
+    "unique": 23,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 2.91,
+    "mean_repeated_tokens": 0.07,
+    "examples": [
+      "does leave days ?",
+      "",
+      "vpn access requires"
+    ]
+  },
+  {
+    "model": "base",
+    "config": "T=1.5",
+    "trials": 100,
+    "unique": 65,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 96.0,
+    "mean_raw_tokens": 4.17,
+    "mean_repeated_tokens": 0.23,
+    "examples": [
+      "leave database .",
+      "does vpn annual leave days ? what does vpn days ?",
+      ""
+    ]
+  },
+  {
+    "model": "base",
+    "config": "top-k=5",
+    "trials": 100,
+    "unique": 13,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 2.62,
+    "mean_repeated_tokens": 0.02,
+    "examples": [
+      "does leave days ?",
+      "",
+      "vpn a requires"
+    ]
+  },
+  {
+    "model": "base",
+    "config": "top-p=.9",
+    "trials": 100,
+    "unique": 9,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 2.51,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "does leave days ?",
+      "",
+      "vpn access requires"
+    ]
+  },
+  {
+    "model": "base",
+    "config": "penalties",
+    "trials": 100,
+    "unique": 23,
+    "exact_pct": 0.0,
+    "heldout_exact_pct": 0.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 2.9,
+    "mean_repeated_tokens": 0.03,
+    "examples": [
+      "does leave days ?",
+      "",
+      "vpn access requires"
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "greedy",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 50.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "T=0.5",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 50.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "T=1",
+    "trials": 100,
+    "unique": 4,
+    "exact_pct": 97.0,
+    "heldout_exact_pct": 35.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "twelve days ."
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "T=1.5",
+    "trials": 100,
+    "unique": 29,
+    "exact_pct": 70.0,
+    "heldout_exact_pct": 17.5,
+    "eos_pct": 99.0,
+    "mean_raw_tokens": 4.27,
+    "mean_repeated_tokens": 0.06,
+    "examples": [
+      "manager approval .",
+      "manager days .",
+      "relational database require"
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "top-k=5",
+    "trials": 100,
+    "unique": 3,
+    "exact_pct": 98.0,
+    "heldout_exact_pct": 45.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "twelve days ."
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "top-p=.9",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 37.5,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "instruct",
+    "config": "penalties",
+    "trials": 100,
+    "unique": 4,
+    "exact_pct": 97.0,
+    "heldout_exact_pct": 35.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "twelve days ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "greedy",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 25.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "T=0.5",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 35.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "T=1",
+    "trials": 100,
+    "unique": 3,
+    "exact_pct": 98.0,
+    "heldout_exact_pct": 22.5,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "relational approval ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "T=1.5",
+    "trials": 100,
+    "unique": 22,
+    "exact_pct": 75.0,
+    "heldout_exact_pct": 7.5,
+    "eos_pct": 99.0,
+    "mean_raw_tokens": 4.25,
+    "mean_repeated_tokens": 0.04,
+    "examples": [
+      "manager approval .",
+      "policy approval vpn .",
+      "manager twelve ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "top-k=5",
+    "trials": 100,
+    "unique": 3,
+    "exact_pct": 98.0,
+    "heldout_exact_pct": 27.5,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "relational approval ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "top-p=.9",
+    "trials": 100,
+    "unique": 1,
+    "exact_pct": 100.0,
+    "heldout_exact_pct": 25.0,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 4.0,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval ."
+    ]
+  },
+  {
+    "model": "dpo",
+    "config": "penalties",
+    "trials": 100,
+    "unique": 3,
+    "exact_pct": 98.0,
+    "heldout_exact_pct": 22.5,
+    "eos_pct": 100.0,
+    "mean_raw_tokens": 3.99,
+    "mean_repeated_tokens": 0.0,
+    "examples": [
+      "manager approval .",
+      "manager .",
+      "relational approval ."
+    ]
+  }
+]
