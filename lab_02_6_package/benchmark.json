@@ -1,0 +1,2103 @@
+{
+  "all-standard": {
+    "requests": 32,
+    "accuracy": 0.6875,
+    "valid_rate": 1.0,
+    "mean_latency_ms": 16.368811218756107,
+    "p95_latency_ms": 22.52796799996304,
+    "cost_per_1000_usd": 0.03940625,
+    "calls": {
+      "standard": 28,
+      "vision": 4
+    },
+    "escalations": 0,
+    "by_intent_accuracy": {
+      "calculate": 0.0,
+      "extract": 1.0,
+      "image": 1.0,
+      "plan": 0.0,
+      "qa": 1.0
+    },
+    "estimated_cost_usd": 0.001261,
+    "input_tokens": 1170,
+    "output_tokens": 286,
+    "reasoning_tokens": 0,
+    "visible_tokens": 286,
+    "details": [
+      {
+        "id": "case-01",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN100"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.766001000031338,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-02",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN101"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.347170000040933,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-03",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN102"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.305198000021392,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-04",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN103"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.459114000009322,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-05",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN104"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.388721999954669,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-06",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN105"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.401321000013013,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-07",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN106"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.377634000003582,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-08",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN107"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.467498000020896,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-09",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN108"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.377194999985022,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-10",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN109"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.374219000023004,
+        "estimated_cost_usd": 2.65e-05,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-11",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.43485999997074,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-12",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 16.66424900002994,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-13",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.32395499998529,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-14",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.437114000008023,
+        "estimated_cost_usd": 4.15e-05,
+        "input_tokens": 47,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-15",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.457394000009117,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-16",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.436871000019892,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-17",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.617066000004343,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-18",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.394330000049194,
+        "estimated_cost_usd": 4.15e-05,
+        "input_tokens": 47,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-19",
+        "intent": "calculate",
+        "answer": {
+          "success": 9700.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.423772000019653,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-20",
+        "intent": "calculate",
+        "answer": {
+          "success": 900.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.415792999988298,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-21",
+        "intent": "calculate",
+        "answer": {
+          "success": 1900.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.488640000000942,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-22",
+        "intent": "calculate",
+        "answer": {
+          "success": 400.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.411045000007562,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-23",
+        "intent": "calculate",
+        "answer": {
+          "success": 300.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.727231000028041,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-24",
+        "intent": "calculate",
+        "answer": {
+          "success": 60.0
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.455410999948072,
+        "estimated_cost_usd": 3e-05,
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-25",
+        "intent": "plan",
+        "answer": {
+          "option": "A"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.510912000024746,
+        "estimated_cost_usd": 6.6e-05,
+        "input_tokens": 96,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-26",
+        "intent": "plan",
+        "answer": {
+          "option": "A"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.383445000054508,
+        "estimated_cost_usd": 6.6e-05,
+        "input_tokens": 96,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-27",
+        "intent": "plan",
+        "answer": {
+          "option": "A"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.44465299997455,
+        "estimated_cost_usd": 6.6e-05,
+        "input_tokens": 96,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-28",
+        "intent": "plan",
+        "answer": {
+          "option": "A"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.446418000010453,
+        "estimated_cost_usd": 6.6e-05,
+        "input_tokens": 96,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": false
+      },
+      {
+        "id": "case-29",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 2
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.52796799996304,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-30",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 0
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.734564000018054,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-31",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 3
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.352118000014798,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-32",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 4
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.450077999963014,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      }
+    ]
+  },
+  "all-reasoning": {
+    "requests": 32,
+    "accuracy": 1.0,
+    "valid_rate": 1.0,
+    "mean_latency_ms": 42.63283331249568,
+    "p95_latency_ms": 45.807138999975905,
+    "cost_per_1000_usd": 0.9666250000000001,
+    "calls": {
+      "reasoning": 28,
+      "vision": 4
+    },
+    "escalations": 0,
+    "by_intent_accuracy": {
+      "calculate": 1.0,
+      "extract": 1.0,
+      "image": 1.0,
+      "plan": 1.0,
+      "qa": 1.0
+    },
+    "estimated_cost_usd": 0.030932,
+    "input_tokens": 1170,
+    "output_tokens": 3600,
+    "reasoning_tokens": 3314,
+    "visible_tokens": 286,
+    "details": [
+      {
+        "id": "case-01",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN100"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.50384100002702,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-02",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN101"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.412918000010905,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-03",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN102"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.39819199999329,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-04",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN103"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.480538999981945,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-05",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN104"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.807138999975905,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-06",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN105"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.53187999999864,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-07",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN106"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.53054699999848,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-08",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN107"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.506328999977086,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-09",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN108"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.63849400000208,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-10",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN109"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.38248100004694,
+        "estimated_cost_usd": 0.000882,
+        "input_tokens": 17,
+        "output_tokens": 106,
+        "reasoning_tokens": 97,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-11",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.65680399997518,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-12",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.44104500001822,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-13",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.53774400000066,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-14",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.434435000004214,
+        "estimated_cost_usd": 0.001182,
+        "input_tokens": 47,
+        "output_tokens": 136,
+        "reasoning_tokens": 127,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-15",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.43001199999708,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-16",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.407109999985096,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-17",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.399303000010605,
+        "estimated_cost_usd": 0.00119,
+        "input_tokens": 47,
+        "output_tokens": 137,
+        "reasoning_tokens": 127,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-18",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.583283999974356,
+        "estimated_cost_usd": 0.001182,
+        "input_tokens": 47,
+        "output_tokens": 136,
+        "reasoning_tokens": 127,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-19",
+        "intent": "calculate",
+        "answer": {
+          "success": 9880.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.52501500000972,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-20",
+        "intent": "calculate",
+        "answer": {
+          "success": 950.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.45807699997795,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-21",
+        "intent": "calculate",
+        "answer": {
+          "success": 1980.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.415034999962245,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-22",
+        "intent": "calculate",
+        "answer": {
+          "success": 425.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.37795900000674,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-23",
+        "intent": "calculate",
+        "answer": {
+          "success": 340.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.635319999973945,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-24",
+        "intent": "calculate",
+        "answer": {
+          "success": 90.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.43542400000433,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-25",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.513311999968664,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-26",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 46.02148899999747,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-27",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.43521599998712,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-28",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.49643300003936,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-29",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 2
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.42734100002508,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-30",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 0
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.446276999971815,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-31",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 3
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.388640999963627,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-32",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 4
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.593029999995906,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      }
+    ]
+  },
+  "adaptive": {
+    "requests": 32,
+    "accuracy": 1.0,
+    "valid_rate": 1.0,
+    "mean_latency_ms": 23.86282281249308,
+    "p95_latency_ms": 45.711595000000216,
+    "cost_per_1000_usd": 0.4080625,
+    "calls": {
+      "slm": 10,
+      "standard": 10,
+      "reasoning": 10,
+      "vision": 4
+    },
+    "escalations": 2,
+    "by_intent_accuracy": {
+      "calculate": 1.0,
+      "extract": 1.0,
+      "image": 1.0,
+      "plan": 1.0,
+      "qa": 1.0
+    },
+    "estimated_cost_usd": 0.013058,
+    "input_tokens": 1204,
+    "output_tokens": 1632,
+    "reasoning_tokens": 1328,
+    "visible_tokens": 304,
+    "details": [
+      {
+        "id": "case-01",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN100"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.7079770000191274,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-02",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN101"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.295002000001659,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-03",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN102"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.293294999977661,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-04",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN103"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.324560999985351,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-05",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN104"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.421693999982381,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-06",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN105"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.2653789999558285,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-07",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN106"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.410508000044501,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-08",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN107"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "slm",
+        "escalated": false,
+        "calls": [
+          "slm"
+        ],
+        "latency_ms": 6.328996999968695,
+        "estimated_cost_usd": 5.300000000000001e-06,
+        "input_tokens": 17,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-09",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN108"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "standard",
+        "escalated": true,
+        "calls": [
+          "slm",
+          "standard"
+        ],
+        "latency_ms": 22.07957999996779,
+        "estimated_cost_usd": 3.18e-05,
+        "input_tokens": 34,
+        "output_tokens": 18,
+        "reasoning_tokens": 0,
+        "visible_tokens": 18,
+        "correct": true
+      },
+      {
+        "id": "case-10",
+        "intent": "extract",
+        "answer": {
+          "booking": "VN109"
+        },
+        "valid": true,
+        "initial_route": "slm",
+        "final_route": "standard",
+        "escalated": true,
+        "calls": [
+          "slm",
+          "standard"
+        ],
+        "latency_ms": 21.715290000031473,
+        "estimated_cost_usd": 3.18e-05,
+        "input_tokens": 34,
+        "output_tokens": 18,
+        "reasoning_tokens": 0,
+        "visible_tokens": 18,
+        "correct": true
+      },
+      {
+        "id": "case-11",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.377237999985027,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-12",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.56079099998442,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-13",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.358606999996027,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-14",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.369942999996056,
+        "estimated_cost_usd": 4.15e-05,
+        "input_tokens": 47,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-15",
+        "intent": "qa",
+        "answer": {
+          "answer": "manager approval"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.422651999983827,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-16",
+        "intent": "qa",
+        "answer": {
+          "answer": "receipt required"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.385847999993985,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-17",
+        "intent": "qa",
+        "answer": {
+          "answer": "12 days"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.399951999995665,
+        "estimated_cost_usd": 4.35e-05,
+        "input_tokens": 47,
+        "output_tokens": 10,
+        "reasoning_tokens": 0,
+        "visible_tokens": 10,
+        "correct": true
+      },
+      {
+        "id": "case-18",
+        "intent": "qa",
+        "answer": {
+          "answer": "UNKNOWN"
+        },
+        "valid": true,
+        "initial_route": "standard",
+        "final_route": "standard",
+        "escalated": false,
+        "calls": [
+          "standard"
+        ],
+        "latency_ms": 15.354462000004787,
+        "estimated_cost_usd": 4.15e-05,
+        "input_tokens": 47,
+        "output_tokens": 9,
+        "reasoning_tokens": 0,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-19",
+        "intent": "calculate",
+        "answer": {
+          "success": 9880.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.58595899999318,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-20",
+        "intent": "calculate",
+        "answer": {
+          "success": 950.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.441160999985186,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-21",
+        "intent": "calculate",
+        "answer": {
+          "success": 1980.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.41345199999114,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-22",
+        "intent": "calculate",
+        "answer": {
+          "success": 425.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.94822899997553,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-23",
+        "intent": "calculate",
+        "answer": {
+          "success": 340.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.412032000001545,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-24",
+        "intent": "calculate",
+        "answer": {
+          "success": 90.0
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.465067000009185,
+        "estimated_cost_usd": 0.000952,
+        "input_tokens": 24,
+        "output_tokens": 113,
+        "reasoning_tokens": 104,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-25",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.711595000000216,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-26",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.553385000005164,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-27",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.69464999997308,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-28",
+        "intent": "plan",
+        "answer": {
+          "option": "B"
+        },
+        "valid": true,
+        "initial_route": "reasoning",
+        "final_route": "reasoning",
+        "escalated": false,
+        "calls": [
+          "reasoning"
+        ],
+        "latency_ms": 45.469584999978,
+        "estimated_cost_usd": 0.001672,
+        "input_tokens": 96,
+        "output_tokens": 185,
+        "reasoning_tokens": 176,
+        "visible_tokens": 9,
+        "correct": true
+      },
+      {
+        "id": "case-29",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 2
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.56978100001561,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-30",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 0
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.43409700002985,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-31",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 3
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.429849999980433,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      },
+      {
+        "id": "case-32",
+        "intent": "image",
+        "answer": {
+          "dark_cells": 4
+        },
+        "valid": true,
+        "initial_route": "vision",
+        "final_route": "vision",
+        "escalated": false,
+        "calls": [
+          "vision"
+        ],
+        "latency_ms": 22.409710999966137,
+        "estimated_cost_usd": 5.2e-05,
+        "input_tokens": 24,
+        "output_tokens": 7,
+        "reasoning_tokens": 0,
+        "visible_tokens": 7,
+        "correct": true
+      }
+    ]
+  }
+}

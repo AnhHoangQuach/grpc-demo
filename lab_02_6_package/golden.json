@@ -1,0 +1,514 @@
+[
+  {
+    "id": "case-01",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN100; airline sample"
+    },
+    "expected": {
+      "booking": "VN100"
+    }
+  },
+  {
+    "id": "case-02",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN101; airline sample"
+    },
+    "expected": {
+      "booking": "VN101"
+    }
+  },
+  {
+    "id": "case-03",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN102; airline sample"
+    },
+    "expected": {
+      "booking": "VN102"
+    }
+  },
+  {
+    "id": "case-04",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN103; airline sample"
+    },
+    "expected": {
+      "booking": "VN103"
+    }
+  },
+  {
+    "id": "case-05",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN104; airline sample"
+    },
+    "expected": {
+      "booking": "VN104"
+    }
+  },
+  {
+    "id": "case-06",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN105; airline sample"
+    },
+    "expected": {
+      "booking": "VN105"
+    }
+  },
+  {
+    "id": "case-07",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN106; airline sample"
+    },
+    "expected": {
+      "booking": "VN106"
+    }
+  },
+  {
+    "id": "case-08",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "BOOKING: VN107; airline sample"
+    },
+    "expected": {
+      "booking": "VN107"
+    }
+  },
+  {
+    "id": "case-09",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "booking = VN108; airline sample"
+    },
+    "expected": {
+      "booking": "VN108"
+    }
+  },
+  {
+    "id": "case-10",
+    "intent": "extract",
+    "question": "Extract booking code",
+    "payload": {
+      "text": "booking = VN109; airline sample"
+    },
+    "expected": {
+      "booking": "VN109"
+    }
+  },
+  {
+    "id": "case-11",
+    "intent": "qa",
+    "question": "Look up policy for vpn",
+    "payload": {
+      "key": "vpn",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "manager approval"
+    }
+  },
+  {
+    "id": "case-12",
+    "intent": "qa",
+    "question": "Look up policy for leave",
+    "payload": {
+      "key": "leave",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "12 days"
+    }
+  },
+  {
+    "id": "case-13",
+    "intent": "qa",
+    "question": "Look up policy for expense",
+    "payload": {
+      "key": "expense",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "receipt required"
+    }
+  },
+  {
+    "id": "case-14",
+    "intent": "qa",
+    "question": "Look up policy for refund",
+    "payload": {
+      "key": "refund",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "UNKNOWN"
+    }
+  },
+  {
+    "id": "case-15",
+    "intent": "qa",
+    "question": "Look up policy for vpn",
+    "payload": {
+      "key": "vpn",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "manager approval"
+    }
+  },
+  {
+    "id": "case-16",
+    "intent": "qa",
+    "question": "Look up policy for expense",
+    "payload": {
+      "key": "expense",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "receipt required"
+    }
+  },
+  {
+    "id": "case-17",
+    "intent": "qa",
+    "question": "Look up policy for leave",
+    "payload": {
+      "key": "leave",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "12 days"
+    }
+  },
+  {
+    "id": "case-18",
+    "intent": "qa",
+    "question": "Look up policy for travel",
+    "payload": {
+      "key": "travel",
+      "policy": {
+        "vpn": "manager approval",
+        "leave": "12 days",
+        "expense": "receipt required"
+      }
+    },
+    "expected": {
+      "answer": "UNKNOWN"
+    }
+  },
+  {
+    "id": "case-19",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 10000,
+      "initial_pct": 97,
+      "retry_pct": 60
+    },
+    "expected": {
+      "success": 9880
+    }
+  },
+  {
+    "id": "case-20",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 1000,
+      "initial_pct": 90,
+      "retry_pct": 50
+    },
+    "expected": {
+      "success": 950
+    }
+  },
+  {
+    "id": "case-21",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 2000,
+      "initial_pct": 95,
+      "retry_pct": 80
+    },
+    "expected": {
+      "success": 1980
+    }
+  },
+  {
+    "id": "case-22",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 500,
+      "initial_pct": 80,
+      "retry_pct": 25
+    },
+    "expected": {
+      "success": 425
+    }
+  },
+  {
+    "id": "case-23",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 400,
+      "initial_pct": 75,
+      "retry_pct": 40
+    },
+    "expected": {
+      "success": 340
+    }
+  },
+  {
+    "id": "case-24",
+    "intent": "calculate",
+    "question": "Calculate successful requests after recovery",
+    "payload": {
+      "total": 100,
+      "initial_pct": 60,
+      "retry_pct": 75
+    },
+    "expected": {
+      "success": 90
+    }
+  },
+  {
+    "id": "case-25",
+    "intent": "plan",
+    "question": "Choose lowest-price itinerary respecting budget and max travel time",
+    "payload": {
+      "options": [
+        {
+          "id": "A",
+          "price": 80,
+          "hours": 9
+        },
+        {
+          "id": "B",
+          "price": 100,
+          "hours": 4
+        },
+        {
+          "id": "C",
+          "price": 120,
+          "hours": 3
+        }
+      ],
+      "max_hours": 5,
+      "budget": 110
+    },
+    "expected": {
+      "option": "B"
+    }
+  },
+  {
+    "id": "case-26",
+    "intent": "plan",
+    "question": "Choose lowest-price itinerary respecting budget and max travel time",
+    "payload": {
+      "options": [
+        {
+          "id": "A",
+          "price": 81,
+          "hours": 9
+        },
+        {
+          "id": "B",
+          "price": 101,
+          "hours": 4
+        },
+        {
+          "id": "C",
+          "price": 121,
+          "hours": 3
+        }
+      ],
+      "max_hours": 5,
+      "budget": 111
+    },
+    "expected": {
+      "option": "B"
+    }
+  },
+  {
+    "id": "case-27",
+    "intent": "plan",
+    "question": "Choose lowest-price itinerary respecting budget and max travel time",
+    "payload": {
+      "options": [
+        {
+          "id": "A",
+          "price": 82,
+          "hours": 9
+        },
+        {
+          "id": "B",
+          "price": 102,
+          "hours": 4
+        },
+        {
+          "id": "C",
+          "price": 122,
+          "hours": 3
+        }
+      ],
+      "max_hours": 5,
+      "budget": 112
+    },
+    "expected": {
+      "option": "B"
+    }
+  },
+  {
+    "id": "case-28",
+    "intent": "plan",
+    "question": "Choose lowest-price itinerary respecting budget and max travel time",
+    "payload": {
+      "options": [
+        {
+          "id": "A",
+          "price": 83,
+          "hours": 9
+        },
+        {
+          "id": "B",
+          "price": 103,
+          "hours": 4
+        },
+        {
+          "id": "C",
+          "price": 123,
+          "hours": 3
+        }
+      ],
+      "max_hours": 5,
+      "budget": 113
+    },
+    "expected": {
+      "option": "B"
+    }
+  },
+  {
+    "id": "case-29",
+    "intent": "image",
+    "question": "Count dark cells in image",
+    "payload": {
+      "pixels": [
+        [
+          0,
+          255
+        ],
+        [
+          255,
+          0
+        ]
+      ]
+    },
+    "expected": {
+      "dark_cells": 2
+    }
+  },
+  {
+    "id": "case-30",
+    "intent": "image",
+    "question": "Count dark cells in image",
+    "payload": {
+      "pixels": [
+        [
+          255,
+          255
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    "expected": {
+      "dark_cells": 0
+    }
+  },
+  {
+    "id": "case-31",
+    "intent": "image",
+    "question": "Count dark cells in image",
+    "payload": {
+      "pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    "expected": {
+      "dark_cells": 3
+    }
+  },
+  {
+    "id": "case-32",
+    "intent": "image",
+    "question": "Count dark cells in image",
+    "payload": {
+      "pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "expected": {
+      "dark_cells": 4
+    }
+  }
+]
